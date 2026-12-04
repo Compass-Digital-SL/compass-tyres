@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAMBER Tyre &amp; Fit · The right grip. Every journey.</title>
+<meta name="description" content="CAMBER Tyre & Fit is a fictional tyre retailer concept: find tyres by size or sample vehicle, compare specifications and try a demonstration fitting booking. Concept website by Compass Digital.">
+<meta name="theme-color" content="#0D0E10">
+<meta property="og:title" content="CAMBER Tyre & Fit · concept tyre store">
+<meta property="og:description" content="A fictional tyre retail concept with a working tyre finder, catalogue, cart and demo fitting booking. Built by Compass Digital.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Martian+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-wheel-2400.webp" imagesrcset="assets/img/hero-wheel-mobile-1080.webp 1080w" media="(max-width: 767px)">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo-bar" role="note">
+  <span class="demo-bar__dot" aria-hidden="true"></span>
+  <span><strong>Concept store.</strong> CAMBER is fictional. Prices, stock and bookings are demonstration data. Nothing is sold, charged or booked.</span>
+</div>
+
+<header class="site-head" data-head>
+  <a class="brand" href="#top" aria-label="CAMBER Tyre and Fit, back to top">
+    <svg class="brand__mark" viewBox="0 0 22 32" aria-hidden="true"><rect x="7" y="1" width="8" height="30" rx="4" transform="rotate(-9 11 16)"/></svg>
+    <span class="brand__word">CAMBER</span><span class="brand__sub">Tyre &amp; Fit</span>
+  </a>
+  <nav class="site-nav" aria-label="Primary" id="site-nav">
+    <a href="#finder">Find tyres</a>
+    <a href="#shop">Shop</a>
+    <a href="#categories">Categories</a>
+    <a href="#fitting">Fitting</a>
+    <a href="#sidewall">Tyre guide</a>
+  </nav>
+  <div class="head-actions">
+    <button class="cart-btn" type="button" data-open-cart aria-label="Open cart, 0 items">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/></svg>
+      <span class="cart-btn__label">Cart</span>
+      <span class="cart-count" data-cart-count>0</span>
+    </button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-btn>
+      <span class="sr-only">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+  <nav aria-label="Mobile">
+    <a href="#finder">Find tyres</a>
+    <a href="#shop">Shop all tyres</a>
+    <a href="#categories">Categories</a>
+    <a href="#collections">Brands</a>
+    <a href="#road">How tyres work</a>
+    <a href="#style">Driving style</a>
+    <a href="#fitting">Fitting</a>
+  </nav>
+  <p class="mobile-menu__note">Fictional concept by Compass Digital. Demo data only.</p>
+</div>
+
+<main id="main">
+
+<!-- ============ 01 HERO ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__media" data-hero-media>
+    <picture>
+      <source media="(max-width: 767px)" srcset="assets/img/hero-wheel-mobile-1080.webp">
+      <img src="assets/img/hero-wheel-2400.webp" srcset="assets/img/hero-wheel-800.webp 800w, assets/img/hero-wheel-1400.webp 1400w, assets/img/hero-wheel-2400.webp 2400w" sizes="100vw" alt="A dark alloy wheel and performance tyre under a car's wheel arch on wet asphalt at night, lit by a cool line of light." width="2400" height="1350" fetchpriority="high">
+    </picture>
+    <div class="hero__bands" aria-hidden="true" data-hero-bands><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+  </div>
+  <div class="hero__line" aria-hidden="true" data-hero-line></div>
+  <div class="hero__inner">
+    <p class="eyebrow" data-hero-fade>CAMBER Tyre &amp; Fit <span>/ concept store</span></p>
+    <h1 class="hero__title" id="hero-title">
+      <span class="line"><span>Grip the</span></span>
+      <span class="line"><span>road</span></span>
+      <span class="line"><span>ahead<em>.</em></span></span>
+    </h1>
+    <p class="hero__lede" data-hero-fade>The right grip. Every journey. Find a tyre by size or sample vehicle, compare the specs side by side, and book a demo fitting slot.</p>
+    <div class="hero__ctas" data-hero-fade>
+      <a class="btn btn--accent" href="#finder">Find your tyres <span aria-hidden="true">→</span></a>
+      <a class="btn btn--ghost" href="#collections">Explore the collection</a>
+    </div>
+  </div>
+  <dl class="spec-plate hero__plate" data-hero-fade aria-label="Featured render">
+    <div><dt>Render</dt><dd>VEYRA Apex S</dd></div>
+    <div><dt>Size</dt><dd>225/45 R18 95Y</dd></div>
+    <div><dt>Status</dt><dd>Concept product</dd></div>
+  </dl>
+  <a class="hero__scroll" href="#sidewall"><span>Scroll</span><i aria-hidden="true"></i></a>
+</section>
+
+<!-- ============ 02 READ YOUR SIDEWALL ============ -->
+<section class="sidewall" id="sidewall" aria-labelledby="sidewall-title" data-sidewall>
+  <div class="sidewall__stage">
+    <div class="sidewall__media">
+      <picture>
+        <source media="(max-width: 767px)" srcset="assets/img/sidewall-mobile-1080.webp">
+        <img src="assets/img/sidewall-1400.webp" srcset="assets/img/sidewall-1400.webp 1400w, assets/img/sidewall-2400.webp 2400w" sizes="100vw" alt="Close-up render of a tyre sidewall with the size 205/55 R16 91V moulded into the rubber." width="2400" height="1200" loading="lazy" data-sidewall-img>
+      </picture>
+    </div>
+    <div class="sidewall__copy">
+      <p class="eyebrow">02 · Tyre guide</p>
+      <h2 class="h2" id="sidewall-title">Read your sidewall<em>.</em></h2>
+      <p class="sidewall__intro">Every tyre carries its size in the rubber. Learn the six parts below; the finder asks for the first three.</p>
+      <p class="size-code" aria-hidden="true" data-size-code>
+        <span data-part="0">205</span><span class="sep">/</span><span data-part="1">55</span><span class="sep"> </span><span data-part="2">R</span><span data-part="3">16</span><span class="sep"> </span><span data-part="4">91</span><span data-part="5">V</span>
+      </p>
+      <ol class="size-parts" data-size-parts>
+        <li data-step="0"><b>205</b><span><strong>Width</strong> Tread width in millimetres, wall to wall.</span></li>
+        <li data-step="1"><b>55</b><span><strong>Aspect ratio</strong> The sidewall is 55% as tall as the tyre is wide. Lower numbers mean a shorter sidewall.</span></li>
+        <li data-step="2"><b>R</b><span><strong>Construction</strong> R means radial, the construction used by almost all modern car tyres.</span></li>
+        <li data-step="3"><b>16</b><span><strong>Rim diameter</strong> Fits a 16-inch wheel. This must match your wheel exactly.</span></li>
+        <li data-step="4"><b>91</b><span><strong>Load index</strong> A code for the maximum load per tyre. 91 means 615 kg.</span></li>
+        <li data-step="5"><b>V</b><span><strong>Speed rating</strong> The maximum sustained speed the tyre is rated for. V means 240 km/h.</span></li>
+      </ol>
+      <p class="fineprint">Your vehicle handbook or the placard inside the driver's door lists the sizes, load and speed ratings your car needs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 FINDER ============ -->
+<section class="finder" id="finder" aria-labelledby="finder-title">
+  <div class="finder__head">
+    <p class="eyebrow">03 · Tyre finder</p>
+    <h2 class="h2" id="finder-title">Find the right tyre<em>.</em></h2>
+    <p class="finder__lede">Search by the size on your sidewall, or pick a sample vehicle. Matching sample tyres appear below.</p>
+  </div>
+
+  <div class="finder__panel">
+    <div class="tabs" role="tablist" aria-label="Search method">
+      <button role="tab" id="tab-size" aria-controls="panel-size" aria-selected="true" data-tab="size">By tyre size</button>
+      <button role="tab" id="tab-vehicle" aria-controls="panel-vehicle" aria-selected="false" tabindex="-1" data-tab="vehicle">By sample vehicle</button>
+      <span class="tabs__ink" aria-hidden="true"></span>
+    </div>
+
+    <div class="finder__body">
+      <form class="finder-form" id="panel-size" role="tabpanel" aria-labelledby="tab-size" data-size-form novalidate>
+        <div class="size-preview" aria-live="polite" data-size-preview>
+          <span data-p="w">———</span><i>/</i><span data-p="p">——</span><i> R</i><span data-p="r">——</span>
+        </div>
+        <div class="field-row field-row--3">
+          <label class="field">
+            <span class="field__label">Width <small>mm</small></span>
+            <select name="width" data-size="width"><option value="">Select</option></select>
+          </label>
+          <label class="field">
+            <span class="field__label">Profile <small>%</small></span>
+            <select name="profile" data-size="profile" disabled><option value="">Select width first</option></select>
+          </label>
+          <label class="field">
+            <span class="field__label">Rim <small>inches</small></span>
+            <select name="rim" data-size="rim" disabled><option value="">Select profile first</option></select>
+          </label>
+        </div>
+        <div class="finder-form__actions">
+          <button class="btn btn--accent" type="submit">Show matching tyres</button>
+          <button class="btn btn--text" type="button" data-size-reset>Clear</button>
+          <a class="finder-form__help" href="#sidewall">Where do I find my size?</a>
+        </div>
+      </form>
+
+      <form class="finder-form" id="panel-vehicle" role="tabpanel" aria-labelledby="tab-vehicle" hidden data-vehicle-form novalidate>
+        <p class="sample-flag"><span>Sample data</span> These are fictional demo vehicles with illustrative sizes. They aren't real models and the data isn't a fitment check.</p>
+        <div class="field-row field-row--4">
+          <label class="field"><span class="field__label">Make</span><select name="make" data-veh="make"><option value="">Select</option></select></label>
+          <label class="field"><span class="field__label">Model</span><select name="model" data-veh="model" disabled><option value="">Select make first</option></select></label>
+          <label class="field"><span class="field__label">Year</span><select name="year" data-veh="year" disabled><option value="">Select model first</option></select></label>
+          <label class="field"><span class="field__label">Variant</span><select name="variant" data-veh="variant" disabled><option value="">Select year first</option></select></label>
+        </div>
+        <div class="finder-form__actions">
+          <button class="btn btn--accent" type="submit">Show sample fitment</button>
+          <button class="btn btn--text" type="button" data-veh-reset>Clear</button>
+        </div>
+        <p class="fineprint">No registration lookup: a real one needs a licensed vehicle-data service.</p>
+      </form>
+    </div>
+
+    <div class="finder__results" data-finder-results aria-live="polite" tabindex="-1"></div>
+
+    <p class="warn-note" role="note">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 19 18H1Z"/><path d="M10 8v4M10 14.5v.5" stroke-linecap="round"/></svg>
+      <span><strong>Demo fitment data.</strong> Before you buy, check the tyre size, load index and speed rating against your vehicle manufacturer's handbook or the door-jamb placard.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ 04 CATEGORIES ============ -->
+<section class="cats" id="categories" aria-labelledby="cats-title" data-cats>
+  <div class="cats__head">
+    <p class="eyebrow">04 · Categories</p>
+    <h2 class="h2" id="cats-title">Eight roads<em>.</em><br>Eight kinds of tyre.</h2>
+  </div>
+  <div class="cats__viewport" data-cats-viewport>
+    <ol class="cats__track" data-cats-track></ol>
+  </div>
+</section>
+
+<!-- ============ 05 COLLECTIONS ============ -->
+<section class="coll" id="collections" aria-labelledby="coll-title" data-coll>
+  <div class="coll__stage">
+    <div class="coll__visual">
+      <canvas class="coll__canvas" width="720" height="720" data-seq-canvas aria-hidden="true"></canvas>
+      <img class="coll__fallback" src="assets/seq/seq-06.webp" alt="" width="720" height="720" loading="lazy" data-seq-fallback>
+      <p class="coll__caption mono" aria-hidden="true"><span data-seq-frame>000</span>° · concept render</p>
+    </div>
+    <div class="coll__copy">
+      <p class="eyebrow">05 · Collections</p>
+      <h2 class="h2" id="coll-title">Five ranges<em>.</em></h2>
+      <p class="coll__lede">Five fictional brands at three price levels, from everyday value to focused performance.</p>
+      <ol class="coll__list" data-coll-list></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 BUILT FOR THE ROAD ============ -->
+<section class="road" id="road" aria-labelledby="road-title" data-road>
+  <div class="road__stage">
+    <div class="road__bg" aria-hidden="true">
+      <img src="assets/img/tread-1400.webp" srcset="assets/img/tread-1400.webp 1400w, assets/img/tread-2400.webp 2400w" sizes="100vw" alt="" width="2400" height="1350" loading="lazy">
+    </div>
+    <div class="road__inner">
+      <div class="road__head">
+        <p class="eyebrow">06 · Built for the road</p>
+        <h2 class="h2" id="road-title">What a tread is doing<em>.</em></h2>
+      </div>
+      <figure class="road__diagram">
+        <svg viewBox="0 0 400 520" role="img" aria-labelledby="tread-svg-title" data-tread-svg>
+          <title id="tread-svg-title">Simplified tread diagram showing circumferential grooves, sipes, shoulder blocks, the centre rib and the contact patch.</title>
+          <rect class="t-out" x="40" y="20" width="320" height="480" rx="26"/>
+          <g class="t-layer" data-layer="0">
+            <path d="M118 20v480M176 20v480M224 20v480M282 20v480"/>
+          </g>
+          <g class="t-layer" data-layer="1">
+            <path d="M128 40l40 26M128 90l40 26M128 140l40 26M128 190l40 26M128 240l40 26M128 290l40 26M128 340l40 26M128 390l40 26M128 440l40 26M232 66l40-26M232 116l40-26M232 166l40-26M232 216l40-26M232 266l40-26M232 316l40-26M232 366l40-26M232 416l40-26M232 466l40-26"/>
+          </g>
+          <g class="t-layer" data-layer="2">
+            <path d="M40 60h70M40 120h70M40 180h70M40 240h70M40 300h70M40 360h70M40 420h70M40 480h70M290 60h70M290 120h70M290 180h70M290 240h70M290 300h70M290 360h70M290 420h70M290 480h70"/>
+          </g>
+          <g class="t-layer" data-layer="3">
+            <rect x="184" y="20" width="32" height="480"/>
+          </g>
+          <g class="t-layer" data-layer="4">
+            <rect class="t-patch" x="52" y="200" width="296" height="120" rx="40"/>
+          </g>
+        </svg>
+        <figcaption class="mono">Simplified diagram · not to scale</figcaption>
+      </figure>
+      <ol class="road__steps" data-road-steps>
+        <li data-step="0"><span class="mono">01</span><h3>Tread pattern</h3><p>Circumferential grooves run around the tyre. Lateral grooves and fine slits called sipes cut across it. The mix of the two decides how the tyre meets the road.</p></li>
+        <li data-step="1"><span class="mono">02</span><h3>Grip</h3><p>Grip comes from the rubber compound and the contact patch, the small area of each tyre touching the road. On wet roads, grooves and sipes give water somewhere to go.</p></li>
+        <li data-step="2"><span class="mono">03</span><h3>Handling</h3><p>Large shoulder blocks and solid ribs flex less under cornering and braking, which drivers often feel as more direct steering. Shorter sidewalls flex less too.</p></li>
+        <li data-step="3"><span class="mono">04</span><h3>Comfort</h3><p>Taller sidewalls, more compliant construction and varied block spacing are common ways designers reduce road noise and soften bumps.</p></li>
+        <li data-step="4"><span class="mono">05</span><h3>Durability</h3><p>Compound, tread depth, alignment and correct inflation all shape how a tyre wears. Regular pressure checks and rotation help it wear evenly.</p></li>
+      </ol>
+      <p class="fineprint road__note">General explanation of tyre design. These aren't performance claims for any product in this concept store.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 DRIVING STYLE ============ -->
+<section class="style" id="style" aria-labelledby="style-title">
+  <div class="style__head">
+    <p class="eyebrow">07 · Driving style</p>
+    <h2 class="h2" id="style-title">Find your driving style<em>.</em></h2>
+    <p>Three quick questions. We'll suggest a tyre category and a few sample tyres to start with.</p>
+  </div>
+  <form class="style__form" data-style-form>
+    <fieldset class="q" data-q="road">
+      <legend><span class="mono">Q1</span> Where do you drive most?</legend>
+      <div class="chips">
+        <label><input type="radio" name="road" value="city"><span>City streets</span></label>
+        <label><input type="radio" name="road" value="motorway"><span>Motorways &amp; long trips</span></label>
+        <label><input type="radio" name="road" value="winding"><span>Winding roads</span></label>
+        <label><input type="radio" name="road" value="rough"><span>Gravel, dirt &amp; tracks</span></label>
+        <label><input type="radio" name="road" value="loads"><span>Carrying loads</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="q" data-q="priority">
+      <legend><span class="mono">Q2</span> What matters most?</legend>
+      <div class="chips">
+        <label><input type="radio" name="priority" value="comfort"><span>Comfort &amp; quiet</span></label>
+        <label><input type="radio" name="priority" value="handling"><span>Sharp handling</span></label>
+        <label><input type="radio" name="priority" value="value"><span>Long life &amp; value</span></label>
+        <label><input type="radio" name="priority" value="offroad"><span>Off-road ability</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="q" data-q="vehicle">
+      <legend><span class="mono">Q3</span> What do you drive?</legend>
+      <div class="chips">
+        <label><input type="radio" name="vehicle" value="hatch"><span>Hatch or saloon</span></label>
+        <label><input type="radio" name="vehicle" value="coupe"><span>Coupé</span></label>
+        <label><input type="radio" name="vehicle" value="suv"><span>SUV or crossover</span></label>
+        <label><input type="radio" name="vehicle" value="4x4"><span>4×4 or pickup</span></label>
+        <label><input type="radio" name="vehicle" value="van"><span>Van</span></label>
+        <label><input type="radio" name="vehicle" value="moto"><span>Motorcycle</span></label>
+      </div>
+    </fieldset>
+  </form>
+  <div class="style__result" data-style-result aria-live="polite">
+    <p class="style__placeholder">Answer the three questions to see a suggestion.</p>
+  </div>
+</section>
+
+<!-- ============ 08 FITTING ============ -->
+<section class="fit" id="fitting" aria-labelledby="fit-title" data-fit>
+  <div class="fit__head">
+    <p class="eyebrow">08 · Fitting</p>
+    <h2 class="h2" id="fit-title">From checkout<br>to fitting bay<em>.</em></h2>
+    <p>Choose your tyres online, then pick delivery or a demo fitting slot at checkout.</p>
+  </div>
+  <ol class="fit__steps">
+    <li class="fit-step">
+      <figure><img src="assets/img/workshop-changer-600.webp" srcset="assets/img/workshop-changer-600.webp 600w, assets/img/workshop-changer-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 90vw" alt="A fitter seating a tyre onto an alloy wheel on a tyre-changing machine." width="1200" height="1800" loading="lazy"></figure>
+      <span class="mono">01</span><h3>Choose online</h3><p>Find your size, compare specs and add a set to your cart.</p>
+    </li>
+    <li class="fit-step">
+      <figure><img src="assets/img/workshop-gloves-900.webp" srcset="assets/img/workshop-gloves-900.webp 900w, assets/img/workshop-gloves-1800.webp 1800w" sizes="(min-width: 900px) 30vw, 90vw" alt="Gloved hands checking a tyre mounted on a car in a workshop." width="1800" height="1200" loading="lazy"></figure>
+      <span class="mono">02</span><h3>Pick a bay and time</h3><p>Choose the main demo workshop or a demo partner location, then a date and slot.</p>
+    </li>
+    <li class="fit-step">
+      <figure><img src="assets/img/workshop-wrench-900.webp" srcset="assets/img/workshop-wrench-900.webp 900w, assets/img/workshop-wrench-1800.webp 1800w" sizes="(min-width: 900px) 30vw, 90vw" alt="An impact wrench tightening the wheel nuts on an alloy wheel." width="1800" height="1200" loading="lazy"></figure>
+      <span class="mono">03</span><h3>Fitted and balanced</h3><p>The demo fitting service includes fitting, balancing, a new valve and recycling your old tyres.</p>
+    </li>
+    <li class="fit-step fit-step--last">
+      <div class="fit-step__mark" aria-hidden="true"><svg viewBox="0 0 22 32"><rect x="7" y="1" width="8" height="30" rx="4" transform="rotate(-9 11 16)"/></svg></div>
+      <span class="mono">04</span><h3>Drive away</h3><p>Re-check your tyre pressures after the first few days, and regularly after that.</p>
+    </li>
+  </ol>
+  <ul class="fit__options" aria-label="Fulfilment options at checkout">
+    <li><span class="mono">A</span><h3>Tyres only, delivered</h3><p>Flat demo delivery fee of <span data-fee="delivery"></span>.</p></li>
+    <li><span class="mono">B</span><h3>Fitting at the demo workshop</h3><p><span data-fee="fitting"></span> per tyre. Choose a date and slot.</p></li>
+    <li><span class="mono">C</span><h3>Fitting at a demo partner</h3><p><span data-fee="fitting"></span> per tyre. Choose a location, date and slot.</p></li>
+  </ul>
+  <p class="fineprint">Illustrative fees. Locations, slots and availability are demonstration data.</p>
+</section>
+
+<!-- ============ 09 FINAL CTA ============ -->
+<section class="cta" aria-labelledby="cta-title">
+  <div class="cta__media" aria-hidden="true">
+    <img src="assets/img/cta-wheel-1400.webp" srcset="assets/img/cta-wheel-800.webp 800w, assets/img/cta-wheel-1400.webp 1400w, assets/img/cta-wheel-2400.webp 2400w" sizes="100vw" alt="" width="2400" height="1350" loading="lazy">
+  </div>
+  <div class="cta__inner">
+    <h2 class="cta__title" id="cta-title">Your next journey starts at the <em>contact patch.</em></h2>
+    <form class="cta__finder" data-cta-form>
+      <label class="field field--dark"><span class="field__label">Width</span><select name="width" data-cta="width"><option value="">—</option></select></label>
+      <label class="field field--dark"><span class="field__label">Profile</span><select name="profile" data-cta="profile"><option value="">—</option></select></label>
+      <label class="field field--dark"><span class="field__label">Rim</span><select name="rim" data-cta="rim"><option value="">—</option></select></label>
+      <button class="btn btn--accent" type="submit">Find tyres</button>
+    </form>
+    <a class="btn btn--ghost" href="#shop" data-shop-all>Shop all tyres</a>
+  </div>
+</section>
+
+<!-- ============ SHOP ============ -->
+<section class="shop" id="shop" aria-labelledby="shop-title">
+  <div class="shop__head">
+    <div>
+      <p class="eyebrow">Catalogue</p>
+      <h2 class="h2" id="shop-title">All tyres<em>.</em></h2>
+    </div>
+    <p class="shop__note"><span class="pill pill--demo">Demo data</span> Illustrative prices in LKR, per tyre. Sample availability only.</p>
+  </div>
+  <div class="shop__bar">
+    <label class="search">
+      <span class="sr-only">Search by brand or model</span>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      <input type="search" placeholder="Search brand or model" data-q autocomplete="off">
+    </label>
+    <label class="sort">
+      <span class="sr-only">Sort</span>
+      <select data-sort>
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="name-asc">Name: A–Z</option>
+        <option value="name-desc">Name: Z–A</option>
+      </select>
+    </label>
+    <button class="btn btn--line filter-btn" type="button" data-open-filters aria-controls="filters" aria-expanded="false">Filters <span class="filter-btn__n" data-filter-n hidden></span></button>
+  </div>
+  <div class="shop__grid">
+    <aside class="filters" id="filters" aria-label="Filters" data-filters>
+      <div class="filters__head">
+        <h3>Filters</h3>
+        <button class="icon-btn filters__close" type="button" data-close-filters aria-label="Close filters">×</button>
+      </div>
+      <div class="filters__body" data-lenis-prevent>
+        <fieldset class="fgroup">
+          <legend>Tyre size</legend>
+          <div class="field-row field-row--3 field-row--tight">
+            <label class="field field--sm"><span class="field__label">Width</span><select data-f="width"><option value="">Any</option></select></label>
+            <label class="field field--sm"><span class="field__label">Profile</span><select data-f="profile"><option value="">Any</option></select></label>
+            <label class="field field--sm"><span class="field__label">Rim</span><select data-f="rim"><option value="">Any</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="fgroup"><legend>Category</legend><div class="checks" data-f-cats></div></fieldset>
+        <fieldset class="fgroup"><legend>Brand</legend><div class="checks" data-f-brands></div></fieldset>
+        <fieldset class="fgroup">
+          <legend>Price per tyre</legend>
+          <div class="range" data-range>
+            <div class="range__track"><span class="range__fill" data-range-fill></span></div>
+            <label><span class="sr-only">Minimum price</span><input type="range" data-f="pmin" step="500"></label>
+            <label><span class="sr-only">Maximum price</span><input type="range" data-f="pmax" step="500"></label>
+          </div>
+          <p class="range__out mono" data-range-out></p>
+        </fieldset>
+        <label class="toggle"><input type="checkbox" data-f="stock"><span>Only show sample "in stock"</span></label>
+      </div>
+      <div class="filters__foot">
+        <button class="btn btn--text" type="button" data-clear-filters>Clear all</button>
+        <button class="btn btn--accent filters__apply" type="button" data-close-filters>Show <span data-apply-n>0</span> tyres</button>
+      </div>
+    </aside>
+    <div class="results">
+      <div class="results__meta">
+        <p aria-live="polite" data-result-count></p>
+        <div class="active-chips" data-active-chips></div>
+      </div>
+      <ul class="plist" data-plist></ul>
+      <div class="empty" data-empty hidden>
+        <h3>No sample tyres match those filters.</h3>
+        <p data-empty-hint></p>
+        <button class="btn btn--line" type="button" data-clear-filters>Clear filters</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__brand">
+    <span class="brand__word">CAMBER</span>
+    <p>The right grip. Every journey.</p>
+  </div>
+  <div class="foot__cols">
+    <div>
+      <h3>Shop</h3>
+      <a href="#finder">Tyre finder</a><a href="#shop">All tyres</a><a href="#categories">Categories</a><a href="#collections">Brands</a>
+    </div>
+    <div>
+      <h3>Learn</h3>
+      <a href="#sidewall">Read your sidewall</a><a href="#road">How tread works</a><a href="#style">Driving style</a><a href="#fitting">Fitting</a>
+    </div>
+    <div class="foot__legal">
+      <h3>About this concept</h3>
+      <p>CAMBER Tyre &amp; Fit and the brands HALVORN, VEYRA, OSTRAND and KESSICK are fictional. Products, prices, stock, vehicles, workshops and appointment slots are demonstration data. No orders, payments or bookings are processed. A real store would need payment, stock, delivery and workshop-scheduling integrations.</p>
+      <p>Tyre images are original 3D renders. Photography from Unsplash, see <a href="CREDITS.md">credits</a>.</p>
+    </div>
+  </div>
+  <p class="foot__by">Concept website by <a href="https://compassdigital.space" rel="noopener">Compass Digital</a></p>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="#finder"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>Find</a>
+  <a href="#shop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Shop</a>
+  <button type="button" data-open-cart><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/></svg>Cart <span class="cart-count" data-cart-count>0</span></button>
+</nav>
+
+<!-- ============ OVERLAYS ============ -->
+<div class="scrim" data-scrim hidden></div>
+
+<aside class="drawer drawer--product" role="dialog" aria-modal="true" aria-labelledby="pd-title" hidden data-pd>
+  <button class="icon-btn drawer__close" type="button" data-close aria-label="Close product details">×</button>
+  <div class="drawer__scroll" data-lenis-prevent data-pd-body></div>
+</aside>
+
+<aside class="drawer drawer--cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden data-cart>
+  <div class="drawer__head">
+    <h2 id="cart-title">Your cart</h2>
+    <button class="icon-btn" type="button" data-close aria-label="Close cart">×</button>
+  </div>
+  <div class="drawer__scroll" data-lenis-prevent data-cart-body></div>
+  <div class="drawer__foot" data-cart-foot></div>
+</aside>
+
+<div class="compare-tray" data-compare-tray hidden>
+  <div class="compare-tray__items" data-compare-items></div>
+  <button class="btn btn--accent" type="button" data-open-compare>Compare</button>
+  <button class="btn btn--text" type="button" data-clear-compare>Clear</button>
+</div>
+
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="cmp-title" hidden data-compare>
+  <div class="modal__card" data-lenis-prevent>
+    <div class="modal__head"><h2 id="cmp-title">Compare tyres</h2><button class="icon-btn" type="button" data-close aria-label="Close comparison">×</button></div>
+    <div class="modal__body" data-compare-body></div>
+  </div>
+</div>
+
+<div class="checkout" role="dialog" aria-modal="true" aria-labelledby="co-title" hidden data-checkout>
+  <div class="checkout__bar">
+    <p class="checkout__brand"><span class="brand__word">CAMBER</span> <span>Demo checkout</span></p>
+    <button class="icon-btn" type="button" data-close aria-label="Close checkout">×</button>
+  </div>
+  <div class="checkout__demo" role="note"><strong>Demonstration only.</strong> No payment is taken, no stock is reserved and no appointment is booked.</div>
+  <ol class="progress" data-progress aria-label="Checkout progress"></ol>
+  <div class="checkout__grid" data-lenis-prevent>
+    <div class="checkout__main">
+      <h2 class="sr-only" id="co-title">Checkout</h2>
+      <div data-co-step tabindex="-1"></div>
+    </div>
+    <aside class="checkout__summary" aria-label="Order summary" data-co-summary></aside>
+  </div>
+  <div class="checkout__nav" data-co-nav></div>
+</div>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="script.js?v=4" defer></script>
+</body>
+</html>
